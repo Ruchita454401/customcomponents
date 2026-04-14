@@ -74,7 +74,8 @@
       "text-input",
       "tnc",
       "wizard",
-      "range"
+      "range",
+      "card"
     ]
 >>>>>>> a59fcee (Initial commit)
   }
